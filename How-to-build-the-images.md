@@ -14,15 +14,15 @@ In source root directory of OrangpiH5 please input
 
 An interface will appear:
 
-<first image>
+[[images/orange-pi-build-1.png]]
 
 Select 1 OrangePi Prima (internal version)  
 
-<second image>
+[[images/orange-pi-build-2.png]]
 
 Enter your root password  
 
-<third image>
+[[images/orange-pi-build-3.png]]
 
 Select build option. Note! Your first compiling must be done in line with the following order, otherwise an error would be reported:
 
@@ -146,7 +146,7 @@ Unzip the file and have the image file `OrangePiH5_Prima.img`
 
 Install `Win32DiskImager` and run it:
 
-<win32 disk imager graphic> 
+[[images/win32diskimager.png]]
 
 Select `OrangePiH5_Prima.img` and choose the target TF card for Device. Others must be configured as shown in the above picture.  Then click the button Write in and wait for the progress bar to finish. Insert the TF card into the target miner.
 
